@@ -482,7 +482,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-12-01T00:53Z",
+  "read_at": "2026-12-01T07:39Z",
   "by": "place.viana-do-castelo@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -490,10 +490,21 @@
    "url": "https://vianatv.pt/apdl-e-porto-de-tarragona-debatem-descarbonizacao-portuaria-em-viana-do-castelo/",
    "source": "Viana TV",
    "date": "2026-11-30",
-   "read_at": "2026-12-01T00:42:37Z",
+   "read_at": "2026-12-01T07:26:49Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Orlando Esteves encabeça lista do CHEGA às eleições intercalares em Paçô",
+    "url": "https://vianatv.pt/orlando-esteves-encabeca-lista-do-chega-as-eleicoes-intercalares-em-paco/",
+    "published": "2026-12-01T07:00Z",
+    "source": "Viana TV",
+    "source_site": "https://www.vianatv.pt",
+    "feed": "https://www.vianatv.pt/feed/",
+    "read_at": "2026-12-01T07:26:49Z",
+    "mentions_place": false,
+    "date": "2026-12-01"
+   },
    {
     "title": "Entregues quatro carrinhas para apoio às atividades de duas freguesias e um clube desportivo",
     "url": "https://vianaaominuto.pt/entregues-quatro-carrinhas-para-apoio-as-atividades-de-duas-freguesias-e-um-clube-desportivo/",
@@ -501,7 +512,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-12-01T00:42:33Z",
+    "read_at": "2026-12-01T07:26:46Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -512,7 +523,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-12-01T00:42:33Z",
+    "read_at": "2026-12-01T07:26:46Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -523,7 +534,7 @@
     "source": "Viana TV",
     "source_site": "https://www.vianatv.pt",
     "feed": "https://www.vianatv.pt/feed/",
-    "read_at": "2026-12-01T00:42:37Z",
+    "read_at": "2026-12-01T07:26:49Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -534,7 +545,7 @@
     "source": "Viana TV",
     "source_site": "https://www.vianatv.pt",
     "feed": "https://www.vianatv.pt/feed/",
-    "read_at": "2026-12-01T00:42:37Z",
+    "read_at": "2026-12-01T07:26:49Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -545,7 +556,7 @@
     "source": "Viana TV",
     "source_site": "https://www.vianatv.pt",
     "feed": "https://www.vianatv.pt/feed/",
-    "read_at": "2026-12-01T00:42:37Z",
+    "read_at": "2026-12-01T07:26:49Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -556,7 +567,7 @@
     "source": "Viana TV",
     "source_site": "https://www.vianatv.pt",
     "feed": "https://www.vianatv.pt/feed/",
-    "read_at": "2026-12-01T00:42:37Z",
+    "read_at": "2026-12-01T07:26:49Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -567,7 +578,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-12-01T00:42:21Z",
+    "read_at": "2026-12-01T07:26:35Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -578,7 +589,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-12-01T00:42:19Z",
+    "read_at": "2026-12-01T07:26:33Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -589,7 +600,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-12-01T00:42:19Z",
+    "read_at": "2026-12-01T07:26:33Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -600,7 +611,7 @@
     "source": "Notícias de Viana",
     "source_site": "https://noticiasdeviana.pt/",
     "feed": "https://noticiasdeviana.pt/feed/",
-    "read_at": "2026-12-01T00:42:10Z",
+    "read_at": "2026-12-01T07:26:26Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -611,7 +622,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-12-01T00:42:19Z",
+    "read_at": "2026-12-01T07:26:33Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -622,7 +633,7 @@
     "source": "A Aurora do Lima",
     "source_site": "https://auroradolima.com/",
     "feed": "https://auroradolima.com/feed/",
-    "read_at": "2026-12-01T00:42:07Z",
+    "read_at": "2026-12-01T07:26:25Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -633,7 +644,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-12-01T00:42:21Z",
+    "read_at": "2026-12-01T07:26:35Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -644,7 +655,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-12-01T00:42:33Z",
+    "read_at": "2026-12-01T07:26:46Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -655,7 +666,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-12-01T00:42:21Z",
+    "read_at": "2026-12-01T07:26:35Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -666,7 +677,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-12-01T00:42:19Z",
+    "read_at": "2026-12-01T07:26:33Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -677,7 +688,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-12-01T00:42:33Z",
+    "read_at": "2026-12-01T07:26:46Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -688,7 +699,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-12-01T00:42:19Z",
+    "read_at": "2026-12-01T07:26:33Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -699,7 +710,7 @@
     "source": "Notícias de Viana",
     "source_site": "https://noticiasdeviana.pt/",
     "feed": "https://noticiasdeviana.pt/feed/",
-    "read_at": "2026-12-01T00:42:10Z",
+    "read_at": "2026-12-01T07:26:26Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -710,7 +721,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-12-01T00:42:33Z",
+    "read_at": "2026-12-01T07:26:46Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -721,7 +732,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-12-01T00:42:33Z",
+    "read_at": "2026-12-01T07:26:46Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -732,7 +743,7 @@
     "source": "Viana TV",
     "source_site": "https://www.vianatv.pt",
     "feed": "https://www.vianatv.pt/feed/",
-    "read_at": "2026-12-01T00:42:37Z",
+    "read_at": "2026-12-01T07:26:49Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -743,18 +754,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-12-01T00:42:21Z",
-    "mentions_place": false,
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Cantora de Seixas lança sete temas do projeto «Histórias que Cantam»",
-    "url": "https://vianatv.pt/cantora-de-seixas-lanca-sete-temas-do-projeto-historias-que-cantam/",
-    "published": "2026-11-30T14:10Z",
-    "source": "Viana TV",
-    "source_site": "https://www.vianatv.pt",
-    "feed": "https://www.vianatv.pt/feed/",
-    "read_at": "2026-12-01T00:42:37Z",
+    "read_at": "2026-12-01T07:26:35Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -765,7 +765,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-12-01T00:42:19Z",
+    "read_at": "2026-12-01T07:26:33Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -776,7 +776,7 @@
     "source": "Notícias de Viana",
     "source_site": "https://noticiasdeviana.pt/",
     "feed": "https://noticiasdeviana.pt/feed/",
-    "read_at": "2026-12-01T00:42:10Z",
+    "read_at": "2026-12-01T07:26:26Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -787,7 +787,7 @@
     "source": "A Aurora do Lima",
     "source_site": "https://auroradolima.com/",
     "feed": "https://auroradolima.com/feed/",
-    "read_at": "2026-12-01T00:42:07Z",
+    "read_at": "2026-12-01T07:26:25Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -798,7 +798,7 @@
     "source": "A Aurora do Lima",
     "source_site": "https://auroradolima.com/",
     "feed": "https://auroradolima.com/feed/",
-    "read_at": "2026-12-01T00:42:07Z",
+    "read_at": "2026-12-01T07:26:25Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -809,7 +809,7 @@
     "source": "Notícias de Viana",
     "source_site": "https://noticiasdeviana.pt/",
     "feed": "https://noticiasdeviana.pt/feed/",
-    "read_at": "2026-12-01T00:42:10Z",
+    "read_at": "2026-12-01T07:26:26Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -820,7 +820,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-12-01T00:42:21Z",
+    "read_at": "2026-12-01T07:26:35Z",
     "mentions_place": false,
     "date": "2026-11-30"
    }
